@@ -1,94 +1,126 @@
-<h3 align="center">
-  🚀 Fullstack Developer & DevSecOps Engineer
-</h3>
+<!-- ========== HEADER ========== -->
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0d1117,60:1D9E75,100:dd6b20&height=230&section=header&text=Vadim%20Cebanu&fontSize=56&fontColor=ffffff&fontAlign=30&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20DevSecOps%20Engineer&descSize=18&descAlign=30&descAlignY=58&rotate=-6&animation=twinkling" width="100%"/>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=React;Angular;TypeScript;Python;Django;DRF;Docker;Linux;NGINX;Cloud+Security;&center=true&color=dd6b20&size=20&width=400&height=30" />
+  <a href="https://vadimcebanu.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=1D9E75&center=false&vCenter=false&multiline=true&repeat=true&width=620&height=110&lines=%24+ssh+vadim%40vadimcebanu.dev;%5B%E2%9C%94%5D+Connection+secured+%E2%80%94+key+authenticated+%F0%9F%94%90;%5B%E2%9C%94%5D+Loading+stack%3A+Python+%C2%B7+Django+%C2%B7+Angular+%C2%B7+React+%C2%B7+Docker;%24+Welcome!+Building+web+apps+%E2%80%94+and+shipping+them+secure." alt="Terminal typing SVG"/>
+  </a>
 </p>
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=1D9E75&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Vadim+%F0%9F%91%8B;Fullstack+Developer;DevSecOps+%7C+IT-Security+%26+Cloud;Python+%2B+Django+%2B+DRF;" alt="Typing SVG" />
-</h3>
-<h3 align="center">👤 About Me</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20work-1D9E75?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Location-Germany-dd6b20?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Focus-Fullstack%20%7C%20DevSecOps-0d1117?style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=vadim-cebanu&style=flat-square&color=1D9E75&label=Profile+views"/>
+</p>
+
+---
+
+<!-- ========== ABOUT ========== -->
+<h2>👨‍💻 $ whoami</h2>
+
 <table>
 <tr>
-<td width="60%" valign="top">
-I'm a **Fullstack Developer** with a **DevSecOps** focus, based in Germany. I build modern web applications end to end — and I care about how they are shipped, hardened and run in production.
- 
-- 🎓 Completed **Frontend**, **Backend** and **DevSecOps (IT-Security & Cloud)** training at Developer Akademie
-- 🔐 Focus: secure deployments, containerization, Linux server hardening and web security
-- 🐳 Dockerized Django + Angular apps with PostgreSQL, served behind NGINX
-- 🛡️ Practising web pentesting with OWASP Juice Shop
-- 🌍 Languages: Romanian, Russian, German, English
-- 📫 Open to **Fullstack** and **DevSecOps** roles — feel free to reach out
+<td width="58%" valign="top">
+
+```python
+class VadimCebanu:
+    """Fullstack Developer who ships secure."""
+
+    def __init__(self):
+        self.role      = "Fullstack Developer & DevSecOps Engineer"
+        self.location  = "Germany 🇩🇪"
+        self.languages = ["Romanian", "Russian", "German", "English"]
+
+    @property
+    def certificates(self):
+        return {
+            "Frontend Developer": "Developer Akademie · IHK certified",
+            "Backend Developer":  "Developer Akademie",
+            "DevSecOps":          "IT-Security & Cloud · Developer Akademie",
+        }
+
+    @property
+    def stack(self):
+        return {
+            "frontend": ["Angular", "React", "TypeScript"],
+            "backend":  ["Python", "Django", "DRF", "PostgreSQL"],
+            "devsecops": ["Docker", "Linux", "NGINX", "Cloudflare", "OWASP"],
+        }
+
+    def status(self):
+        return "🟢 Ready to build it, ship it & secure it — for your team."
+
+
+me = VadimCebanu()
+print(me.status())
+# >>> 🟢 Ready to build it, ship it & secure it — for your team.
+```
+
 </td>
-<td width="40%">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%">
+<td width="42%" valign="middle" align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
+
 </td>
 </tr>
 </table>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-<h3 align="center">🎓 Certifications</h3>
- 
-<p align="center">
-✅ Frontend Developer — Developer Akademie (IHK certified)<br>
-✅ Backend Developer — Developer Akademie<br>
-✅ DevSecOps (IT-Security & Cloud) — Developer Akademie
+
+---
+
+<!-- ========== WHAT I DO ========== -->
+<h2>⚡ What I do</h2>
+
+| | |
+|---|---|
+| 🎨 **Frontend** | Responsive UIs with Angular, React & TypeScript — designed in Figma, built pixel-accurate |
+| ⚙️ **Backend** | REST APIs with Django & DRF, PostgreSQL, Redis, auth & permissions |
+| 🐳 **DevOps** | Dockerized multi-service apps (Docker Compose), NGINX reverse proxy, self-hosted via Cloudflare |
+| 🔐 **Security** | Linux server hardening (SSH keys, firewall), OWASP Top 10, web pentesting with Juice Shop |
+
+---
+
+<!-- ========== TECH STACK ========== -->
+<h2>🛠️ Tech Stack</h2>
+
+<p align="center"><b>Frontend</b><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,vue,materialui,figma&theme=dark" />
 </p>
-<h3 align="center">🛠️ Tech Stack</h3>
- 
-<h3 align="center">Frontend</h3>
-<p align="center">
-<img src="assets/icons/html-logo.png" width="48" title="HTML5"/>
-<img src="assets/icons/css-logo.png" width="48" title="CSS3"/>
-<img src="assets/icons/type-logo.png" width="48" title="TypeScript"/>
-<img src="assets/icons/vue-logo.png" width="48" title="Vue.js"/>
-<img src="assets/icons/angular-logo.png" width="48" title="Angular"/>
-<img src="assets/icons/RxJs.png" width="48" title="RxJs"/>
-<img src="assets/icons/java-logo.png" width="48" title="JavaScript"/>
-<img src="assets/icons/React.png" width="48" title="React"/>
-<img src="assets/icons/material.svg" width="48" title="Material Design"/>
-<img src="assets/icons/figma.svg" width="48" title="Figma"/>
+
+<p align="center"><b>Backend & Data</b><br/>
+  <img src="https://skillicons.dev/icons?i=python,django,flask,postgres,redis,firebase,supabase&theme=dark" />
 </p>
-<h3 align="center">Backend</h3>
-<p align="center">
-<img src="assets/icons/python-logo.png" width="48" title="Python"/>
-<img src="assets/icons/Django.png" width="48" title="Django"/>
-<img src="assets/icons/DRF.png" width="48" title="Django REST Framework"/>
-<img src="assets/icons/Flask.png" width="48" title="Flask"/>
-<img src="assets/icons/api-logo.png" width="48" title="REST API"/>
+
+<p align="center"><b>DevSecOps & Cloud</b><br/>
+  <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,bash,nginx,cloudflare,githubactions,git,vscode&theme=dark" />
 </p>
-<h3 align="center">Database</h3>
+
 <p align="center">
-<img src="assets/icons/PostgreSQL.png" width="48" title="PostgreSQL"/>
-<img src="assets/icons/SQL.png" width="48" title="SQL"/>
-<img src="assets/icons/Redis.png" width="48" title="Redis"/>
-<img src="assets/icons/firebase-logo.png" width="48" title="Firebase"/>
-<img src="assets/icons/supabase.svg" width="48" title="Supabase"/>
+  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SSH_Hardening-222222?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scrum-1D9E75?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
 </p>
-<h3 align="center">DevSecOps & Cloud</h3>
+
+---
+
+<!-- ========== STATS ========== -->
+<h2>📊 GitHub Stats</h2>
+
 <p align="center">
-<img src="assets/icons/Docker.png" width="48" title="Docker"/>
-<img src="assets/icons/Linux.png" width="48" title="Linux"/>
-<img src="assets/icons/Shell-Scripting.png" width="48" title="Shell Scripting"/>
-<img src="assets/icons/Cloud.png" width="48" title="Cloud"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vadim-cebanu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=1D9E75&icon_color=dd6b20&text_color=c9d1d9&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vadim-cebanu&layout=compact&hide_border=true&bg_color=0d1117&title_color=1D9E75&text_color=c9d1d9&langs_count=8" />
 </p>
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=ubuntu,nginx,githubactions,cloudflare&perline=4" alt="Ubuntu, NGINX, GitHub Actions, Cloudflare"/>
+  <img src="https://streak-stats.demolab.com?user=vadim-cebanu&hide_border=true&background=0d1117&ring=1D9E75&fire=dd6b20&currStreakLabel=1D9E75&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 </p>
+
 <p align="center">
-<img src="https://img.shields.io/badge/SSH_Hardening-222?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/OWASP_Top_10-000?style=for-the-badge&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Juice_Shop-E44D26?style=for-the-badge&logo=owasp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vadim-cebanu&bg_color=0d1117&color=c9d1d9&line=1D9E75&point=dd6b20&area=true&area_color=1D9E75&hide_border=true" width="100%"/>
 </p>
-<h3 align="center">Tools & Platforms</h3>
-<p align="center">
-<img src="assets/icons/git-logo.png" width="48" title="Git"/>
-<img src="assets/icons/Heroku.png" width="48" title="Heroku"/>
-<img src="assets/icons/scrum-logo.png" width="48" title="Scrum"/>
-<img src="assets/icons/vscode.svg" width="48" title="VS Code"/>
-</p>
-<h3 align="center">📊 GitHub Activity</h3>
- 
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vadim-cebanu/vadim-cebanu/output/github-snake-dark.svg" />
@@ -96,15 +128,22 @@ I'm a **Fullstack Developer** with a **DevSecOps** focus, based in Germany. I bu
     <img alt="github-snake" src="https://raw.githubusercontent.com/vadim-cebanu/vadim-cebanu/output/github-snake.svg" />
   </picture>
 </p>
-<h3 align="center">📫 Get in Touch</h3>
- 
+
+---
+
+<!-- ========== CONTACT ========== -->
+<h2 align="center">📫 Let's connect</h2>
+
 <p align="center">
-💼 <a href="https://linkedin.com/in/cebanu-vadim">LinkedIn</a> &nbsp;•&nbsp;
-🌐 <a href="https://vadimcebanu.dev">Portfolio</a> &nbsp;•&nbsp;
-📧 <a href="mailto:info@vadimcebanu.dev">info@vadimcebanu.dev</a>
+  <a href="https://vadimcebanu.dev"><img src="https://img.shields.io/badge/Portfolio-vadimcebanu.dev-1D9E75?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://vadim-cebanu.github.io/portfolio/"><img src="https://img.shields.io/badge/Blog-Portfolio-8B5CF6?style=for-the-badge&logo=docusaurus&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/cebanu-vadim"><img src="https://img.shields.io/badge/LinkedIn-cebanu--vadim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:info@vadimcebanu.dev"><img src="https://img.shields.io/badge/Email-info@vadimcebanu.dev-dd6b20?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
+
 <p align="center">
-  <i>“The best error message is the one that never shows up.”</i> — Thomas Fuchs
+  <i>“Security is not a product, but a process.”</i> — Bruce Schneier
 </p>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
- 
+
+<!-- ========== FOOTER ========== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dd6b20,50:1D9E75,100:0d1117&height=120&section=footer" width="100%"/>
